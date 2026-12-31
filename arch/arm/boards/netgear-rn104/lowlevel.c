@@ -9,16 +9,22 @@
 #include <mach/mvebu/barebox-arm-head.h>
 #include <mach/mvebu/lowlevel.h>
 
+extern char __dtb_armada_370_rn102_bb_start[];
 extern char __dtb_armada_370_rn104_bb_start[];
+
+static void __noreturn rn10x_entry(void *fdt)
+{
+	arm_cpu_lowlevel_init();
+
+	armada_370_xp_barebox_entry(fdt + get_runtime_offset());
+}
+
+ENTRY_FUNCTION_MVEBU(start_netgear_rn102, r0, r1, r2)
+{
+	rn10x_entry(__dtb_armada_370_rn102_bb_start);
+}
 
 ENTRY_FUNCTION_MVEBU(start_netgear_rn104, r0, r1, r2)
 {
-	void *fdt;
-
-	arm_cpu_lowlevel_init();
-
-	fdt = __dtb_armada_370_rn104_bb_start +
-		get_runtime_offset();
-
-	armada_370_xp_barebox_entry(fdt);
+	rn10x_entry(__dtb_armada_370_rn104_bb_start);
 }

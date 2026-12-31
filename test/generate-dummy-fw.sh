@@ -40,6 +40,7 @@ FW_MVEBU_BINARY0="
 	arch/arm/boards/lenovo-ix4-300d/binary.0
 	arch/arm/boards/marvell-armada-xp-db/binary.0
 	arch/arm/boards/marvell-armada-xp-gp/binary.0
+	arch/arm/boards/netgear-rn102/binary.0
 	arch/arm/boards/netgear-rn104/binary.0
 	arch/arm/boards/netgear-rn2120/binary.0
 	arch/arm/boards/plathome-openblocks-ax3/binary.0

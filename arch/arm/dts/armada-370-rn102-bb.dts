@@ -1,0 +1,13 @@
+/*
+ * Barebox specific DT overlay for Netgear ReadyNAS 102
+ */
+
+#include "arm/marvell/armada-370-netgear-rn102.dts"
+
+/ {
+	barebox,disable-deep-probe;
+
+	chosen {
+		stdout-path = &uart0;
+	};
+};
