@@ -134,6 +134,12 @@ config MACH_RADXA_ROCK3
 	help
 	  Say Y here if you are using a Radxa ROCK3
 
+config MACH_PINE64_QUARTZPRO64
+	select ARCH_RK3588
+	bool "Pine64 QuartzPro64"
+	help
+	  Say Y here if you are using a Pine64 QuartzPro64
+
 config MACH_RADXA_ROCK5
 	select ARCH_RK3588
 	bool "Radxa ROCK5"

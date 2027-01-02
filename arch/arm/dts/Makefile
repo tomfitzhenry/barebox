@@ -135,6 +135,7 @@ lwl-$(CONFIG_MACH_PROTONIC_STM32MP13) += \
 lwl-$(CONFIG_MACH_QNAP_TSX33) += rk3568-qnap-ts433.dtb.o rk3568-qnap-ts433eu.dtb.o
 lwl-$(CONFIG_MACH_RADXA_ROCK) += rk3188-radxarock.dtb.o
 lwl-$(CONFIG_MACH_RADXA_ROCK3) += rk3568-rock-3a.dtb.o
+lwl-$(CONFIG_MACH_PINE64_QUARTZPRO64) += rk3588-quartzpro64.dtb.o
 lwl-$(CONFIG_MACH_RADXA_ROCK5) += \
 	rk3588-rock-5b.dtb.o \
 	rk3588-rock-5t.dtb.o
